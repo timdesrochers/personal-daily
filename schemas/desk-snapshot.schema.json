@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/desk-snapshot.schema.json",
+  "title": "Personal Daily desk snapshot",
+  "type": "object",
+  "required": ["schema_version", "edition", "desk", "cutoff", "providers", "facts", "blind_spots", "reuse_next_edition"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "edition": {"type": "string", "minLength": 1},
+    "desk": {"enum": ["personal", "money", "public", "standards"]},
+    "cutoff": {"type": "string", "format": "date-time"},
+    "providers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["capability", "provider", "status"],
+        "properties": {
+          "capability": {"type": "string"},
+          "provider": {"type": ["string", "null"]},
+          "status": {"enum": ["checked", "unavailable", "disabled", "failed", "manual"]}
+        }
+      }
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "claim", "source", "observed_at", "fresh_until", "confidence", "sensitivity", "inference"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "claim": {"type": "string", "minLength": 1},
+          "source": {"type": "string", "minLength": 1},
+          "source_ref": {"type": ["string", "null"]},
+          "observed_at": {"type": "string", "format": "date-time"},
+          "fresh_until": {"type": ["string", "null"], "format": "date-time"},
+          "confidence": {"enum": ["high", "medium", "low"]},
+          "sensitivity": {"enum": ["public", "personal", "sensitive", "restricted"]},
+          "inference": {"type": "boolean"},
+          "printable": {"type": ["string", "null"]},
+          "recommended": {"type": "boolean"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "blind_spots": {"type": "array", "items": {"type": "string"}},
+    "privacy_omissions": {"type": "array", "items": {"type": "string"}},
+    "reuse_next_edition": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/newsroom-board.schema.json",
+  "title": "Personal Daily newsroom board post",
+  "type": "object",
+  "required": ["schema_version", "id", "thread", "edition", "posted_at", "author", "kind", "text", "evidence_ids"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^p[0-9]{4}$"},
+    "thread": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "edition": {"type": "string"},
+    "posted_at": {"type": "string", "format": "date-time"},
+    "author": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "kind": {"enum": ["proposal", "evidence", "question", "challenge", "response", "dissent", "decision", "system"]},
+    "reply_to": {"type": ["string", "null"], "pattern": "^p[0-9]{4}$"},
+    "text": {"type": "string", "minLength": 1},
+    "evidence_ids": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}}
+  }
+}

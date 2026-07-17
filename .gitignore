@@ -1,0 +1,13 @@
+.DS_Store
+.timely/
+__pycache__/
+*.py[cod]
+tmp/
+editions/*
+!editions/.gitkeep
+output/html/*.html
+output/newsroom/
+output/playwright/
+output/pdf/*.pdf
+output/previews/*.png
+output/qa/*.json

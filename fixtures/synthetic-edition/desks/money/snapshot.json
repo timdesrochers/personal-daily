@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "edition": "2026-03-02-demo-001",
+  "desk": "money",
+  "cutoff": "2026-03-02T07:00:00+00:00",
+  "providers": [
+    {"capability": "finance", "provider": "synthetic-fixture", "status": "checked"},
+    {"capability": "jobs", "provider": "synthetic-fixture", "status": "checked"}
+  ],
+  "facts": [
+    {
+      "id": "fact-sample-weekly-plan",
+      "claim": "The fictional weekly plan is 480 dollars with a 125 dollar flexible balance.",
+      "source": "synthetic household ledger",
+      "source_ref": "fixture-ledger-week-10",
+      "observed_at": "2026-03-02T06:35:00+00:00",
+      "fresh_until": "2026-03-03T07:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "sensitive",
+      "inference": false,
+      "printable": "Synthetic weekly plan and flexible balance",
+      "recommended": true
+    },
+    {
+      "id": "fact-four-fictional-opportunities",
+      "claim": "The fixture contains four invented professional opportunities with sample salary ranges.",
+      "source": "synthetic opportunity feed",
+      "source_ref": "fixture-opportunities",
+      "observed_at": "2026-03-02T06:38:00+00:00",
+      "fresh_until": "2026-03-03T07:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": "Four fictional opportunities",
+      "recommended": true
+    }
+  ],
+  "blind_spots": ["The fixture contains no real position, liability, movement or opportunity."],
+  "privacy_omissions": ["No financial identifiers or real employment records are present."],
+  "reuse_next_edition": ["Reuse display structure only; refresh all figures and listings."]
+}

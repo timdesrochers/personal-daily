@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 920" role="img" aria-labelledby="title">
+  <title id="title">Abstract portrait C</title><rect width="600" height="920" fill="white"/>
+  <ellipse cx="300" cy="285" rx="158" ry="205" fill="none" stroke="black" stroke-width="18"/>
+  <path d="M148 240q40-190 152-190t152 190M225 365q75 60 150 0M55 900q35-300 245-300t245 300" fill="none" stroke="black" stroke-width="22"/>
+  <path d="M225 285h18M357 285h18" stroke="black" stroke-width="24"/>
+</svg>

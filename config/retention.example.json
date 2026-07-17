@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "archive_root": ".timely/archive",
+  "trash_root": ".timely/trash",
+  "active_workspace_days": 7,
+  "max_active_editions": 21,
+  "abandoned_workspace_days": 30,
+  "temporary_file_hours": 24,
+  "trash_grace_days": 14,
+  "allow_permanent_delete": false,
+  "archive_statuses": ["complete"],
+  "keep_canonical_proof": true,
+  "keep_full_thread_transcripts": true,
+  "compress_thread_transcripts": true,
+  "keep_forever": [
+    "edition_manifest",
+    "final_content",
+    "selected_evidence",
+    "editor_decisions",
+    "source_ledger",
+    "standards_approval",
+    "audit_report",
+    "newsroom_digest",
+    "token_accounting",
+    "corrections",
+    "release_hashes"
+  ]
+}

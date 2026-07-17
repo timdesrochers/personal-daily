@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/newsroom.schema.json",
+  "title": "Personal Daily newsroom configuration",
+  "type": "object",
+  "required": ["schema_version", "enabled", "visibility", "debate_mode", "decision_authority", "require_dissent_summary", "render_html", "factions"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "enabled": {"type": "boolean"},
+    "visibility": {"enum": ["private", "summary", "full"]},
+    "debate_mode": {"enum": ["off", "consequential_decisions", "all_decisions"]},
+    "decision_authority": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "require_dissent_summary": {"type": "boolean"},
+    "render_html": {"type": "boolean"},
+    "factions": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["label", "purpose"],
+        "properties": {
+          "label": {"type": "string", "minLength": 1},
+          "purpose": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

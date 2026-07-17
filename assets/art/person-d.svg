@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 920" role="img" aria-labelledby="title">
+  <title id="title">Abstract portrait D</title><rect width="600" height="920" fill="white"/>
+  <path d="M150 290q0-210 150-210t150 210q0 190-150 260-150-70-150-260Z" fill="none" stroke="black" stroke-width="18"/>
+  <path d="M160 195q140-165 280 0M220 360q80 50 160 0M65 900q25-285 235-310 210 25 235 310" fill="none" stroke="black" stroke-width="22"/>
+  <circle cx="235" cy="285" r="42" fill="none" stroke="black" stroke-width="14"/><circle cx="365" cy="285" r="42" fill="none" stroke="black" stroke-width="14"/><path d="M277 285h46" stroke="black" stroke-width="14"/>
+</svg>

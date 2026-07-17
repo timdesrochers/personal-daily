@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title">
+  <title id="title">Rising sun over a field</title>
+  <rect width="600" height="420" fill="white"/>
+  <circle cx="300" cy="220" r="112" fill="none" stroke="black" stroke-width="18"/>
+  <path d="M50 290 Q155 250 260 290 T550 290 V420 H50 Z" fill="white" stroke="black" stroke-width="18"/>
+  <path d="M300 48V5M165 90l-31-34M435 90l31-34M92 205H38M508 205h54" fill="none" stroke="black" stroke-width="18"/>
+  <path d="M70 345h460M105 380h390" fill="none" stroke="black" stroke-width="12"/>
+</svg>

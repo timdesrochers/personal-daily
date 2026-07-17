@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "edition": "2026-03-02-demo-001",
+  "desk": "public",
+  "cutoff": "2026-03-02T07:00:00+00:00",
+  "providers": [
+    {"capability": "weather", "provider": "synthetic-fixture", "status": "checked"},
+    {"capability": "news", "provider": "synthetic-fixture", "status": "checked"},
+    {"capability": "local_events", "provider": "synthetic-fixture", "status": "checked"},
+    {"capability": "culture", "provider": "synthetic-fixture", "status": "checked"}
+  ],
+  "facts": [
+    {
+      "id": "fact-sample-weather-shape",
+      "claim": "The fictional forecast begins cloudy, clears by evening and remains dry overnight.",
+      "source": "synthetic weather feed",
+      "source_ref": "fixture-weather-2026-03-02",
+      "observed_at": "2026-03-02T06:45:00+00:00",
+      "fresh_until": "2026-03-02T08:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": "Clouds thin before a clear, cool evening",
+      "recommended": true
+    },
+    {
+      "id": "fact-sample-public-briefs",
+      "claim": "Three fictional civic briefs are available for the wire.",
+      "source": "synthetic public desk",
+      "source_ref": "fixture-public-briefs",
+      "observed_at": "2026-03-02T06:47:00+00:00",
+      "fresh_until": "2026-03-03T07:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": "Transit, library and garden briefs",
+      "recommended": true
+    },
+    {
+      "id": "fact-sample-local-listings",
+      "claim": "Four fictional community listings and two fictional cinema slates are available.",
+      "source": "synthetic community calendar",
+      "source_ref": "fixture-community-listings",
+      "observed_at": "2026-03-02T06:50:00+00:00",
+      "fresh_until": "2026-03-02T22:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": "Fictional local listings",
+      "recommended": true
+    },
+    {
+      "id": "fact-sample-movie-listings",
+      "claim": "The two fictional cinemas supply the selected sample titles and showtimes printed in the edition.",
+      "source": "synthetic showtime feed",
+      "source_ref": "fixture-movie-listings",
+      "observed_at": "2026-03-02T06:50:00+00:00",
+      "fresh_until": "2026-03-02T23:59:00+00:00",
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": "Fictional cinema listings",
+      "recommended": true
+    },
+    {
+      "id": "fact-sample-almanac",
+      "claim": "The original geometric almanac illustration and synthetic seasonal copy are available for the sample sidebar.",
+      "source": "synthetic almanac fixture",
+      "source_ref": "fixture-almanac",
+      "observed_at": "2026-03-02T06:52:00+00:00",
+      "fresh_until": null,
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": "Synthetic almanac feature",
+      "recommended": true
+    }
+  ],
+  "blind_spots": ["No fixture statement describes real conditions, news or event status."],
+  "privacy_omissions": ["No personal source was consulted."],
+  "reuse_next_edition": ["Refresh all weather and listings; reuse only the structured fields."]
+}

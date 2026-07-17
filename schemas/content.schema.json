@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/content.schema.json",
+  "title": "Personal Daily two-page content",
+  "description": "Structural contract for the bundled two-page layout. Detailed editorial validation is performed by src/generate.py.",
+  "type": "object",
+  "required": ["schema_version", "evidence_map", "meta", "page1", "page2"],
+  "properties": {
+    "schema_version": {"type": "integer", "minimum": 1},
+    "evidence_map": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}
+      }
+    },
+    "meta": {
+      "type": "object",
+      "required": ["title", "date", "place", "edition", "cutoff", "units", "time_format", "footer_tagline", "token_usage"],
+      "properties": {
+        "time_format": {"enum": ["24-hour", "12-hour"]},
+        "token_usage": {
+          "type": "object",
+          "required": ["total_tokens", "status", "display", "basis", "reconciled_at"],
+          "properties": {
+            "total_tokens": {"type": "integer", "minimum": 0},
+            "status": {"enum": ["measured", "mixed", "estimated"]},
+            "display": {"type": "string", "minLength": 1},
+            "basis": {"type": "string", "minLength": 1},
+            "reconciled_at": {"type": "string", "format": "date-time"}
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "page1": {
+      "type": "object",
+      "required": ["weather", "work", "wire", "observance", "movies", "money"]
+    },
+    "page2": {
+      "type": "object",
+      "required": ["people", "daily_note", "jobs", "city", "more_wire"]
+    }
+  }
+}

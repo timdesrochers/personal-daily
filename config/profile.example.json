@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "reader": {
+    "display_name": "Reader",
+    "masthead": "THE MORNING LEDGER",
+    "place": "Your City",
+    "timezone": "UTC",
+    "locale": "en-US",
+    "units": "metric",
+    "time_format": "24-hour"
+  },
+  "edition": {
+    "audience": "reader_only",
+    "page_size": "US Letter portrait",
+    "pages": 2,
+    "default_cutoff": "07:00",
+    "week_starts": "monday",
+    "lookahead_days": 7
+  },
+  "editorial": {
+    "tone": ["reported", "warm", "concise", "not_commanding"],
+    "preferred_beats": ["weather", "calendar", "important_work", "public_news", "local_events"],
+    "optional_beats": ["people", "money", "opportunities", "culture", "almanac"],
+    "excluded_beats": [],
+    "authoritative_sources": {
+      "scheduled_events": "calendar",
+      "important_work": "planner",
+      "relationships": "relationship_registry"
+    }
+  },
+  "delivery": {
+    "build_proof_pdf": true,
+    "build_press_pdf": true,
+    "printing_enabled": false,
+    "printer_profile": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/token-usage.schema.json",
+  "title": "Personal Daily edition token usage",
+  "type": "object",
+  "required": ["schema_version", "edition", "total_tokens", "status", "display", "basis", "contributors", "coverage", "reconciled_at", "caveat"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "edition": {"type": "string"},
+    "total_tokens": {"type": "integer", "minimum": 0},
+    "status": {"enum": ["measured", "mixed", "estimated"]},
+    "display": {"type": "string", "minLength": 1},
+    "basis": {"type": "string", "minLength": 1},
+    "contributors": {"type": "integer", "minimum": 0},
+    "coverage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["role", "status", "total_tokens", "basis"],
+        "properties": {
+          "role": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "status": {"enum": ["measured", "estimated"]},
+          "total_tokens": {"type": "integer", "minimum": 0},
+          "basis": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "reconciled_at": {"type": "string", "format": "date-time"},
+    "caveat": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": false
+}

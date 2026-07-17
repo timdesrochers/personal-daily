@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/retention.schema.json",
+  "title": "Personal Daily retention policy",
+  "type": "object",
+  "required": ["schema_version", "enabled", "archive_root", "trash_root", "active_workspace_days", "max_active_editions", "abandoned_workspace_days", "temporary_file_hours", "trash_grace_days", "allow_permanent_delete", "archive_statuses", "keep_forever"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "enabled": {"type": "boolean"},
+    "archive_root": {"type": "string", "minLength": 1},
+    "trash_root": {"type": "string", "minLength": 1},
+    "active_workspace_days": {"type": "integer", "minimum": 0},
+    "max_active_editions": {"type": "integer", "minimum": 1},
+    "abandoned_workspace_days": {"type": "integer", "minimum": 1},
+    "temporary_file_hours": {"type": "integer", "minimum": 0},
+    "trash_grace_days": {"type": "integer", "minimum": 1},
+    "allow_permanent_delete": {"type": "boolean"},
+    "archive_statuses": {"type": "array", "items": {"enum": ["approved", "complete"]}},
+    "keep_canonical_proof": {"type": "boolean"},
+    "keep_full_thread_transcripts": {"type": "boolean"},
+    "compress_thread_transcripts": {"type": "boolean"},
+    "keep_forever": {"type": "array", "items": {"type": "string"}}
+  }
+}

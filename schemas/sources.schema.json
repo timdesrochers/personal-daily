@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/sources.schema.json",
+  "title": "Personal Daily source capability map",
+  "type": "object",
+  "required": ["schema_version", "capabilities"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["enabled", "provider", "owner", "mode", "refresh_after_minutes"],
+        "properties": {
+          "enabled": {"type": "boolean"},
+          "provider": {"type": ["string", "null"]},
+          "owner": {"enum": ["personal", "money", "public", "production"]},
+          "mode": {"enum": ["read_only", "explicit_confirmation"]},
+          "refresh_after_minutes": {"type": "integer", "minimum": 0}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "audience": "reader_only",
+  "retention_days": 30,
+  "raw_source_storage": false,
+  "allow": {
+    "first_names": true,
+    "confirmed_relationships": true,
+    "rounded_financial_figures": false,
+    "general_travel_dates": false,
+    "health_appointments": false,
+    "minors": false,
+    "user_contributed_portraits": false
+  },
+  "never_store_or_print": [
+    "credentials",
+    "account_numbers",
+    "card_numbers",
+    "private_addresses",
+    "phone_numbers",
+    "raw_message_bodies",
+    "booking_references",
+    "seat_numbers",
+    "tracking_urls",
+    "verification_codes"
+  ],
+  "require_confirmation_before": [
+    "printing",
+    "including_sensitive_health_detail",
+    "including_precise_travel_logistics",
+    "including_unconfirmed_relationships"
+  ]
+}

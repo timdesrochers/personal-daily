@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/archive-manifest.schema.json",
+  "title": "Personal Daily compact archive manifest",
+  "type": "object",
+  "required": ["schema_version", "edition", "date", "title", "archived_at", "source_status", "retention_policy_version", "selected_fact_count", "evidence_link_count", "token_usage", "files"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "edition": {"type": "string"},
+    "date": {"type": "string", "format": "date"},
+    "title": {"type": "string"},
+    "archived_at": {"type": "string", "format": "date-time"},
+    "source_status": {"enum": ["approved", "complete"]},
+    "retention_policy_version": {"type": "integer", "minimum": 1},
+    "selected_fact_count": {"type": "integer", "minimum": 0},
+    "evidence_link_count": {"type": "integer", "minimum": 0},
+    "token_usage": {"type": "integer", "minimum": 0},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "bytes", "sha256"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "bytes": {"type": "integer", "minimum": 0},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

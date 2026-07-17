@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "edition": "2026-03-02-demo-001",
+  "desk": "standards",
+  "cutoff": "2026-03-02T07:00:00+00:00",
+  "providers": [
+    {"capability": "editorial_evidence", "provider": "synthetic-edition", "status": "checked"},
+    {"capability": "privacy_lint", "provider": "local-audit", "status": "checked"}
+  ],
+  "facts": [
+    {
+      "id": "fact-sample-evidence-complete",
+      "claim": "Every sample package is supported by a synthetic desk fixture.",
+      "source": "synthetic standards review",
+      "source_ref": "fixture-standards-evidence",
+      "observed_at": "2026-03-02T07:00:00+00:00",
+      "fresh_until": null,
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": null,
+      "recommended": false
+    },
+    {
+      "id": "fact-sample-privacy-pass",
+      "claim": "The sample contains no known private source material or forbidden identifier fields.",
+      "source": "synthetic standards review",
+      "source_ref": "fixture-standards-privacy",
+      "observed_at": "2026-03-02T07:00:00+00:00",
+      "fresh_until": null,
+      "confidence": "high",
+      "sensitivity": "public",
+      "inference": false,
+      "printable": null,
+      "recommended": false
+    }
+  ],
+  "blind_spots": ["Approval applies only to the bundled synthetic fixture."],
+  "privacy_omissions": [],
+  "reuse_next_edition": ["Run a new independent review for every real edition."]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/edition.schema.json",
+  "title": "Personal Daily edition manifest",
+  "type": "object",
+  "required": ["schema_version", "slug", "date", "status", "audience", "timezone", "data_cutoff", "desks", "blind_spots"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "date": {"type": "string", "format": "date"},
+    "status": {"enum": ["created", "reporting", "editing", "standards_review", "approved", "production", "complete", "blocked"]},
+    "audience": {"type": "string"},
+    "timezone": {"type": "string"},
+    "data_cutoff": {"type": "string", "format": "date-time"},
+    "desks": {"type": "object"},
+    "blind_spots": {"type": "array", "items": {"type": "string"}},
+    "release": {"type": "object"}
+  }
+}

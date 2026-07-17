@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "edition": "2026-03-02-demo-001",
+  "desk": "personal",
+  "cutoff": "2026-03-02T07:00:00+00:00",
+  "providers": [
+    {"capability": "calendar", "provider": "synthetic-fixture", "status": "checked"},
+    {"capability": "planner", "provider": "synthetic-fixture", "status": "checked"},
+    {"capability": "messages", "provider": "synthetic-fixture", "status": "checked"}
+  ],
+  "facts": [
+    {
+      "id": "fact-seven-day-personal-calendar",
+      "claim": "The synthetic seven-day calendar contains the dated household, work, social and community entries printed in the sample.",
+      "source": "synthetic calendar",
+      "source_ref": "fixture-calendar-seven-day",
+      "observed_at": "2026-03-02T06:40:00+00:00",
+      "fresh_until": "2026-03-08T23:59:00+00:00",
+      "confidence": "high",
+      "sensitivity": "personal",
+      "inference": false,
+      "printable": "Seven-day synthetic calendar",
+      "recommended": true
+    },
+    {
+      "id": "fact-project-review",
+      "claim": "A fictional project review begins at 10:00.",
+      "source": "synthetic calendar",
+      "source_ref": "fixture-calendar-project-review",
+      "observed_at": "2026-03-02T06:40:00+00:00",
+      "fresh_until": "2026-03-02T10:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "personal",
+      "inference": false,
+      "printable": "Project review, 10:00",
+      "recommended": true
+    },
+    {
+      "id": "fact-open-work-three",
+      "claim": "The synthetic planner contains three current work outcomes.",
+      "source": "synthetic planner",
+      "source_ref": "fixture-planner-today",
+      "observed_at": "2026-03-02T06:42:00+00:00",
+      "fresh_until": "2026-03-02T18:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "personal",
+      "inference": false,
+      "printable": "Project brief, delivery window and reading notes",
+      "recommended": true
+    },
+    {
+      "id": "fact-four-fictional-people",
+      "claim": "Four fictional people have current sample briefs and original placeholder art.",
+      "source": "synthetic correspondence ledger",
+      "source_ref": "fixture-people-ledger",
+      "observed_at": "2026-03-02T06:45:00+00:00",
+      "fresh_until": "2026-03-03T07:00:00+00:00",
+      "confidence": "high",
+      "sensitivity": "personal",
+      "inference": false,
+      "printable": "Four fictional profiles",
+      "recommended": true
+    }
+  ],
+  "blind_spots": ["The fixture does not represent a real calendar, planner or correspondence archive."],
+  "privacy_omissions": ["No real identities or source records are present."],
+  "reuse_next_edition": ["Reuse schema and workflow only; refresh every fact."]
+}

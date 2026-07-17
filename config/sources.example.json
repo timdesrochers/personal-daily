@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "capabilities": {
+    "mail": {"enabled": false, "provider": null, "owner": "personal", "mode": "read_only", "refresh_after_minutes": 60},
+    "calendar": {"enabled": false, "provider": null, "owner": "personal", "mode": "read_only", "refresh_after_minutes": 180},
+    "planner": {"enabled": false, "provider": null, "owner": "personal", "mode": "read_only", "refresh_after_minutes": 60},
+    "messages": {"enabled": false, "provider": null, "owner": "personal", "mode": "read_only", "refresh_after_minutes": 60},
+    "finance": {"enabled": false, "provider": null, "owner": "money", "mode": "read_only", "refresh_after_minutes": 720},
+    "jobs": {"enabled": false, "provider": null, "owner": "money", "mode": "read_only", "refresh_after_minutes": 180},
+    "weather": {"enabled": false, "provider": null, "owner": "public", "mode": "read_only", "refresh_after_minutes": 30},
+    "news": {"enabled": false, "provider": null, "owner": "public", "mode": "read_only", "refresh_after_minutes": 180},
+    "local_events": {"enabled": false, "provider": null, "owner": "public", "mode": "read_only", "refresh_after_minutes": 720},
+    "culture": {"enabled": false, "provider": null, "owner": "public", "mode": "read_only", "refresh_after_minutes": 1440},
+    "people_art": {"enabled": false, "provider": "local_files", "owner": "production", "mode": "read_only", "refresh_after_minutes": 1440},
+    "printer": {"enabled": false, "provider": null, "owner": "production", "mode": "explicit_confirmation", "refresh_after_minutes": 0}
+  }
+}

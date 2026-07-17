@@ -1,0 +1,2 @@
+# The HTML generator and tests use only the Python standard library.
+# PDF production is handled by the system commands documented in README.md.

@@ -1,0 +1,1 @@
+"""Personal Daily sample publisher."""

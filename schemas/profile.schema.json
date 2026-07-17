@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/profile.schema.json",
+  "title": "Personal Daily reader profile",
+  "type": "object",
+  "required": ["schema_version", "reader", "edition", "editorial", "delivery"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "reader": {
+      "type": "object",
+      "required": ["display_name", "masthead", "place", "timezone", "locale", "units", "time_format"],
+      "properties": {
+        "display_name": {"type": "string", "minLength": 1},
+        "masthead": {"type": "string", "minLength": 1},
+        "place": {"type": "string", "minLength": 1},
+        "timezone": {"type": "string", "minLength": 1},
+        "locale": {"type": "string", "minLength": 2},
+        "units": {"enum": ["metric", "imperial"]},
+        "time_format": {"enum": ["24-hour", "12-hour"]}
+      },
+      "additionalProperties": false
+    },
+    "edition": {
+      "type": "object",
+      "required": ["audience", "page_size", "pages", "default_cutoff", "lookahead_days"],
+      "properties": {
+        "audience": {"enum": ["reader_only", "household", "custom"]},
+        "page_size": {"type": "string"},
+        "pages": {"type": "integer", "const": 2},
+        "default_cutoff": {"type": "string", "pattern": "^[0-2][0-9]:[0-5][0-9]$"},
+        "week_starts": {"enum": ["monday", "sunday"]},
+        "lookahead_days": {"type": "integer", "minimum": 1, "maximum": 31}
+      }
+    },
+    "editorial": {"type": "object"},
+    "delivery": {"type": "object"}
+  }
+}

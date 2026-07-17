@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/newsroom-thread.schema.json",
+  "title": "Personal Daily newsroom thread metadata",
+  "type": "object",
+  "required": ["schema_version", "slug", "edition", "title", "topic", "state", "created_at", "created_by", "visibility", "decision", "rationale", "dissent_summary", "precedent", "tags"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "edition": {"type": "string"},
+    "title": {"type": "string", "minLength": 1},
+    "topic": {"type": "string", "minLength": 1},
+    "state": {"enum": ["open", "closed"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "created_by": {"type": "string"},
+    "visibility": {"enum": ["private", "summary", "full"]},
+    "closed_at": {"type": ["string", "null"], "format": "date-time"},
+    "decided_by": {"type": "string"},
+    "decision_post": {"type": "string", "pattern": "^p[0-9]{4}$"},
+    "decision": {"type": ["string", "null"]},
+    "rationale": {"type": ["string", "null"]},
+    "dissent_summary": {"type": ["string", "null"]},
+    "precedent": {"type": "boolean"},
+    "tags": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}},
+    "revisit_when": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

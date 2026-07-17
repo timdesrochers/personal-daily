@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "evidence_map": {
+    "story-weather-2026-03-02": ["fact-sample-weather-shape"],
+    "event-2026-03-02-library-return": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-02-team-review": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-02-evening-walk": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-03-market-list": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-03-focus-block": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-04-recycling": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-04-dinner": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-05-budget-check": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-06-groceries": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-06-film": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-07-farmers-market": ["fact-seven-day-personal-calendar"],
+    "event-2026-03-08-weekly-planning": ["fact-seven-day-personal-calendar"],
+    "story-work-2026-03-02": ["fact-open-work-three"],
+    "task-project-brief": ["fact-open-work-three"],
+    "task-vendor-followup": ["fact-open-work-three"],
+    "task-reading-notes": ["fact-open-work-three"],
+    "story-wire-transit-2026-03-02": ["fact-sample-public-briefs"],
+    "story-wire-library-2026-03-02": ["fact-sample-public-briefs"],
+    "story-wire-gardens-2026-03-02": ["fact-sample-public-briefs"],
+    "story-almanac-spring-light-2026-03-02": ["fact-sample-almanac"],
+    "story-movies-2026-03-02": ["fact-sample-movie-listings"],
+    "theatre-central": ["fact-sample-movie-listings"],
+    "listing-central-north-star": ["fact-sample-movie-listings"],
+    "listing-central-small-hours": ["fact-sample-movie-listings"],
+    "listing-central-orchard": ["fact-sample-movie-listings"],
+    "theatre-riverside": ["fact-sample-movie-listings"],
+    "listing-riverside-north-star": ["fact-sample-movie-listings"],
+    "listing-riverside-paper-city": ["fact-sample-movie-listings"],
+    "listing-riverside-orbit": ["fact-sample-movie-listings"],
+    "story-money-2026-03-02": ["fact-sample-weekly-plan"],
+    "story-people-alex-rivera": ["fact-four-fictional-people"],
+    "story-people-jordan-lee": ["fact-four-fictional-people"],
+    "story-people-morgan-brooks": ["fact-four-fictional-people"],
+    "story-people-casey-chen": ["fact-four-fictional-people"],
+    "story-daily-note-2026-03-02": ["fact-open-work-three"],
+    "task-daily-project-brief": ["fact-open-work-three"],
+    "task-daily-delivery-window": ["fact-open-work-three"],
+    "task-daily-reading-notes": ["fact-open-work-three"],
+    "task-daily-review-comments": ["fact-open-work-three"],
+    "task-daily-volunteer-rota": ["fact-open-work-three"],
+    "task-daily-weekend-route": ["fact-open-work-three"],
+    "task-daily-outline-review": ["fact-open-work-three"],
+    "story-opportunities-2026-03-02": ["fact-four-fictional-opportunities"],
+    "job-civic-lab-program": ["fact-four-fictional-opportunities"],
+    "job-field-notes-product": ["fact-four-fictional-opportunities"],
+    "job-harbor-press-digital": ["fact-four-fictional-opportunities"],
+    "job-public-works-portfolio": ["fact-four-fictional-opportunities"],
+    "story-around-town-2026-03-02": ["fact-sample-local-listings"],
+    "event-town-print-workshop": ["fact-sample-local-listings"],
+    "event-town-lantern-walk": ["fact-sample-local-listings"],
+    "event-town-seed-swap": ["fact-sample-local-listings"],
+    "event-town-chamber-set": ["fact-sample-local-listings"],
+    "story-brief-bike-lanes-2026-03-02": ["fact-sample-public-briefs"],
+    "story-brief-food-scraps-2026-03-02": ["fact-sample-public-briefs"],
+    "story-brief-museum-2026-03-02": ["fact-sample-public-briefs"]
+  },
+  "meta": {
+    "title": "THE MORNING LEDGER",
+    "date": "Monday, March 2, 2026",
+    "place": "Example City",
+    "edition": "Sample edition",
+    "cutoff": "07:00 UTC",
+    "units": "Metric edition",
+    "time_format": "24-hour",
+    "footer_tagline": "SYNTHETIC SAMPLE / REPLACE WITH YOUR OWN DATA",
+    "token_usage": {
+      "total_tokens": 86400,
+      "status": "estimated",
+      "display": "TOKEN USE ~86.4K EST.",
+      "basis": "Synthetic example illustrating an estimated edition total.",
+      "reconciled_at": "2026-03-02T12:00:00+00:00"
+    }
+  },
+  "page1": {
+    "weather": {
+      "id": "story-weather-2026-03-02",
+      "kicker": "WEATHER / AIR",
+      "headline": "Clouds thin before a clear, cool evening",
+      "deck": "The sample forecast opens gray, turns brighter by midday and stays dry through the commute.",
+      "body": "A weak front moves east during the morning, leaving a steady northwest breeze and improving visibility. Temperatures peak near 12 C before falling quickly after sunset. Tuesday begins crisp and sunny, with a warmer pattern arriving later in the week.",
+      "source": "SYNTHETIC WEATHER FEED / SAMPLE DATA",
+      "nowcast": {"value": "42", "label": "SAMPLE AIR INDEX", "status": "GOOD", "time": "06:45"},
+      "glances": [
+        {"label": "TODAY", "glyph": "cloud", "temperature": "12 / 5", "condition": "CLOUDS, THEN SUN", "rain": "RAIN 10%"},
+        {"label": "TONIGHT", "glyph": "moon", "temperature": "4", "condition": "CLEAR AND COOL", "rain": "RAIN 2%"},
+        {"label": "TOMORROW", "glyph": "cloud", "temperature": "14 / 3", "condition": "SUNNY", "rain": "RAIN 1%"}
+      ],
+      "days": [
+        {"day": "MONDAY", "date": "2", "condition": "CLOUDS / SUN", "high": "12", "low": "5", "rain": "10%", "events": [
+          {"id": "event-2026-03-02-library-return", "text": "Library books due"},
+          {"id": "event-2026-03-02-team-review", "start_time": "10:00", "text": "Project review"},
+          {"id": "event-2026-03-02-evening-walk", "start_time": "18:15", "text": "Neighborhood walk"}
+        ]},
+        {"day": "TUESDAY", "date": "3", "condition": "SUNNY", "high": "14", "low": "3", "rain": "1%", "events": [
+          {"id": "event-2026-03-03-market-list", "text": "Prepare market list"},
+          {"id": "event-2026-03-03-focus-block", "start_time": "09:30", "text": "Focus block"}
+        ]},
+        {"day": "WEDNESDAY", "date": "4", "condition": "PARTLY CLOUDY", "high": "15", "low": "6", "rain": "8%", "events": [
+          {"id": "event-2026-03-04-recycling", "text": "Recycling pickup"},
+          {"id": "event-2026-03-04-dinner", "start_time": "19:00", "text": "Dinner with friends"}
+        ]},
+        {"day": "THURSDAY", "date": "5", "condition": "BREEZY", "high": "16", "low": "7", "rain": "15%", "events": [
+          {"id": "event-2026-03-05-budget-check", "text": "Weekly budget check"}
+        ]},
+        {"day": "FRIDAY", "date": "6", "condition": "LIGHT RAIN", "high": "13", "low": "8", "rain": "55%", "events": [
+          {"id": "event-2026-03-06-groceries", "text": "Grocery pickup"},
+          {"id": "event-2026-03-06-film", "start_time": "20:00", "text": "Film screening"}
+        ]},
+        {"day": "SATURDAY", "date": "7", "condition": "CLEARING", "high": "15", "low": "7", "rain": "20%", "events": [
+          {"id": "event-2026-03-07-farmers-market", "start_time": "09:00", "text": "Farmers market"}
+        ]},
+        {"day": "SUNDAY", "date": "8", "condition": "SUNNY", "high": "17", "low": "6", "rain": "2%", "events": [
+          {"id": "event-2026-03-08-weekly-planning", "start_time": "17:30", "text": "Weekly planning"}
+        ]}
+      ]
+    },
+    "work": {
+      "id": "story-work-2026-03-02",
+      "kicker": "TODAY'S WORK",
+      "headline": "On deck today",
+      "deck": "Three concrete outcomes keep the day legible without turning the page into a task dump.",
+      "items": [
+        {"id": "task-project-brief", "label": "PROJECT BRIEF", "text": "Resolve the two open questions, update the decision log and circulate the short review copy."},
+        {"id": "task-vendor-followup", "label": "VENDOR FOLLOW-UP", "text": "Confirm the delivery window and record the revised estimate in the shared tracker."},
+        {"id": "task-reading-notes", "label": "READING NOTES", "text": "Finish the final chapter and capture five useful points before the evening walk."}
+      ],
+      "counts": "TODAY 3 / WAITING 2 / LATER 4",
+      "source": "SYNTHETIC TASK LEDGER / SAMPLE DATA",
+      "inside": "PAGE 2 / People; assignment ledger; opportunities; local listings; briefs"
+    },
+    "wire": {
+      "kicker": "THE WIRE",
+      "items": [
+        {"id": "story-wire-transit-2026-03-02", "headline": "Transit trial adds two early trains", "body": "The fictional regional operator begins a six-week schedule test intended to reduce the morning platform crowd.", "source": "SAMPLE PUBLIC DESK"},
+        {"id": "story-wire-library-2026-03-02", "headline": "Library opens tool-lending desk", "body": "Residents may borrow basic repair kits after completing a brief safety orientation.", "source": "SAMPLE CIVIC BULLETIN"},
+        {"id": "story-wire-gardens-2026-03-02", "headline": "Garden plots enter spring lottery", "body": "Applications for the community garden's sixty plots remain open through Friday.", "source": "SAMPLE PARKS NOTICE"}
+      ]
+    },
+    "observance": {
+      "id": "story-almanac-spring-light-2026-03-02",
+      "kicker": "ALMANAC",
+      "headline": "The light returns",
+      "deck": "Longer afternoons make early March a useful checkpoint for routines that slipped during winter.",
+      "body": "This synthetic feature demonstrates the illustrated sidebar. Replace it with an observance, short essay, recipe, artwork note or other recurring column. Keeping the section compact gives the page a pause between dense schedules and figures.",
+      "image": "../../assets/art/almanac.svg",
+      "image_alt": "Black-and-white illustration of a rising sun over a field",
+      "credit": "Original geometric sample artwork",
+      "source": "SYNTHETIC ALMANAC / SAMPLE DATA"
+    },
+    "movies": {
+      "id": "story-movies-2026-03-02",
+      "kicker": "AT THE MOVIES",
+      "headline": "Evening screens",
+      "deck": "The second venue prints only selected titles absent from the first venue's slate.",
+      "source": "SYNTHETIC SHOWTIMES / SAMPLE DATA",
+      "theatres": [
+        {"id": "theatre-central", "name": "CENTRAL CINEMA", "films": [
+          {"id": "listing-central-north-star", "title": "North Star", "times": "18:20 / 21:00", "selected": true},
+          {"id": "listing-central-small-hours", "title": "The Small Hours", "times": "17:40 / 20:10", "selected": true},
+          {"id": "listing-central-orchard", "title": "Orchard Road", "times": "19:15", "selected": false}
+        ]},
+        {"id": "theatre-riverside", "name": "RIVERSIDE / UNIQUE ONLY", "films": [
+          {"id": "listing-riverside-north-star", "title": "North Star", "times": "overlap omitted", "selected": false},
+          {"id": "listing-riverside-paper-city", "title": "Paper City", "times": "18:45 / 21:20", "selected": true},
+          {"id": "listing-riverside-orbit", "title": "Low Orbit", "times": "20:30", "selected": true}
+        ]}
+      ]
+    },
+    "money": {
+      "id": "story-money-2026-03-02",
+      "kicker": "HOUSEHOLD DESK",
+      "headline": "Money",
+      "deck": "Use rounded or intentionally scoped figures; never publish credentials or account identifiers.",
+      "body": "The sample ledger sets aside this week's fixed costs and keeps a modest buffer for flexible spending. A planned household purchase moved to next week, so the remaining discretionary target is unchanged.",
+      "figures": [
+        {"value": "$480", "label": "SAMPLE WEEKLY PLAN"},
+        {"value": "$125", "label": "SAMPLE FLEXIBLE BALANCE"}
+      ],
+      "status": "SYNTHETIC FIGURES / NOT A REAL ACCOUNT BALANCE",
+      "source": "SYNTHETIC HOUSEHOLD LEDGER / SAMPLE DATA"
+    }
+  },
+  "page2": {
+    "people": {
+      "kicker": "PEOPLE IN THE PAPER",
+      "deck": "Four fictional profiles demonstrate the fixed card grid without exposing real contacts or relationships.",
+      "source": "SYNTHETIC CORRESPONDENCE LEDGER / SAMPLE DATA",
+      "items": [
+        {"id": "story-people-alex-rivera", "name": "Alex Rivera", "relationship": "PROJECT COLLABORATOR", "headline": "Review notes arrive Wednesday", "body": "Alex is consolidating comments on the sample brief and expects to send a clean decision list before the next review.", "image": "../../assets/art/person-a.svg"},
+        {"id": "story-people-jordan-lee", "name": "Jordan Lee", "relationship": "NEIGHBORHOOD ORGANIZER", "headline": "Tool desk needs volunteers", "body": "Jordan is assembling a short orientation rota for the fictional library's new repair-kit lending desk.", "image": "../../assets/art/person-b.svg"},
+        {"id": "story-people-morgan-brooks", "name": "Morgan Brooks", "relationship": "LONGTIME FRIEND", "headline": "Saturday walk is penciled in", "body": "Morgan suggested the river path after the farmers market, with a weather check planned Friday evening.", "image": "../../assets/art/person-c.svg"},
+        {"id": "story-people-casey-chen", "name": "Casey Chen", "relationship": "CREATIVE PARTNER", "headline": "A new draft enters the queue", "body": "Casey's revised outline is ready for a first pass once the project brief leaves today's work list.", "image": "../../assets/art/person-d.svg"}
+      ]
+    },
+    "daily_note": {
+      "id": "story-daily-note-2026-03-02",
+      "kicker": "ASSIGNMENT LEDGER",
+      "headline": "A short list with clear edges",
+      "deck": "The page distinguishes work to do, replies owed by others and items deliberately parked for later.",
+      "sections": [
+        {"label": "INBOX", "items": [
+          {"id": "task-daily-project-brief", "text": "Project brief decision log"},
+          {"id": "task-daily-delivery-window", "text": "Delivery-window confirmation"},
+          {"id": "task-daily-reading-notes", "text": "Reading notes and key points"}
+        ]},
+        {"label": "WAITING FOR", "items": [
+          {"id": "task-daily-review-comments", "text": "Review comments from Alex"},
+          {"id": "task-daily-volunteer-rota", "text": "Volunteer rota from Jordan"}
+        ]},
+        {"label": "SCHEDULED / LATER", "items": [
+          {"id": "task-daily-weekend-route", "text": "Weekend walking route"},
+          {"id": "task-daily-outline-review", "text": "Casey's outline review"}
+        ]}
+      ],
+      "source": "SYNTHETIC DAILY NOTE / SAMPLE DATA"
+    },
+    "jobs": {
+      "id": "story-opportunities-2026-03-02",
+      "kicker": "OPPORTUNITIES",
+      "deck": "Fictional entries show the compact role-and-range treatment.",
+      "items": [
+        {"id": "job-civic-lab-program", "employer": "CIVIC LAB", "role": "Program Director", "salary": "$120K-$145K", "detail": "Community programs, partnerships and measurable service delivery."},
+        {"id": "job-field-notes-product", "employer": "FIELD NOTES CO-OP", "role": "Product Lead", "salary": "$110K-$135K", "detail": "Research, roadmap ownership and cross-functional delivery."},
+        {"id": "job-harbor-press-digital", "employer": "HARBOR PRESS", "role": "Director of Digital Publishing", "salary": "$125K-$150K", "detail": "Editorial systems, audience tools and production operations."},
+        {"id": "job-public-works-portfolio", "employer": "PUBLIC WORKS STUDIO", "role": "Portfolio Manager", "salary": "$105K-$130K", "detail": "Program governance, planning and executive communication."}
+      ],
+      "source": "SYNTHETIC OPPORTUNITY FEED / SAMPLE DATA"
+    },
+    "city": {
+      "id": "story-around-town-2026-03-02",
+      "kicker": "AROUND TOWN",
+      "headline": "Four low-key ways out of the house",
+      "deck": "These fictional listings demonstrate the two-column service grid.",
+      "items": [
+        {"id": "event-town-print-workshop", "name": "Open Print Workshop", "type": "ART + MAKING", "detail": "WED 18:00 / COMMUNITY PRESS"},
+        {"id": "event-town-lantern-walk", "name": "River Lantern Walk", "type": "OUTDOORS", "detail": "FRI 19:00 / NORTH LANDING"},
+        {"id": "event-town-seed-swap", "name": "Spring Seed Swap", "type": "GARDENING", "detail": "SAT 10:00 / CENTRAL LIBRARY"},
+        {"id": "event-town-chamber-set", "name": "Sunday Chamber Set", "type": "MUSIC", "detail": "SUN 16:00 / HARBOR HALL"}
+      ],
+      "source": "SYNTHETIC COMMUNITY CALENDAR / SAMPLE DATA"
+    },
+    "more_wire": {
+      "kicker": "MORE BRIEFS",
+      "items": [
+        {"id": "story-brief-bike-lanes-2026-03-02", "headline": "Bike-lane repainting starts west", "body": "Crews begin a fictional three-mile refresh Tuesday, with rolling curb restrictions through Thursday.", "source": "SAMPLE TRANSPORT DESK"},
+        {"id": "story-brief-food-scraps-2026-03-02", "headline": "Food-scrap pilot adds weekend hours", "body": "Two sample drop sites will open earlier on Saturdays during the spring trial.", "source": "SAMPLE SANITATION NOTICE"},
+        {"id": "story-brief-museum-2026-03-02", "headline": "Museum extends design exhibition", "body": "The fictional survey of everyday print objects remains on view for three additional weeks.", "source": "SAMPLE CULTURE DESK"}
+      ]
+    }
+  }
+}

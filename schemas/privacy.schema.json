@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/privacy.schema.json",
+  "title": "Personal Daily privacy policy",
+  "type": "object",
+  "required": ["schema_version", "audience", "retention_days", "raw_source_storage", "allow", "never_store_or_print", "require_confirmation_before"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "audience": {"enum": ["reader_only", "household", "custom"]},
+    "retention_days": {"type": "integer", "minimum": 0},
+    "raw_source_storage": {"const": false},
+    "allow": {"type": "object", "additionalProperties": {"type": "boolean"}},
+    "never_store_or_print": {"type": "array", "items": {"type": "string"}},
+    "require_confirmation_before": {"type": "array", "items": {"type": "string"}}
+  }
+}

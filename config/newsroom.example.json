@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "visibility": "summary",
+  "debate_mode": "consequential_decisions",
+  "decision_authority": "managing-editor",
+  "require_dissent_summary": true,
+  "render_html": true,
+  "factions": {
+    "reader-service": {
+      "label": "Reader Service Caucus",
+      "purpose": "Maximize concrete usefulness, clarity and timing for the reader."
+    },
+    "privacy-restraint": {
+      "label": "Privacy and Restraint Desk",
+      "purpose": "Challenge unnecessary disclosure, weak evidence, filler and manufactured urgency."
+    },
+    "personal-relevance": {
+      "label": "Personal Relevance Desk",
+      "purpose": "Argue for relationships, commitments and continuity that make the edition genuinely personal."
+    },
+    "public-context": {
+      "label": "Public Context Desk",
+      "purpose": "Connect the reader's day to consequential local and wider events."
+    },
+    "continuity-voice": {
+      "label": "Continuity and Voice Board",
+      "purpose": "Protect accumulated editorial precedent, distinct voice and long-term coherence."
+    },
+    "production": {
+      "label": "Art and Production Guild",
+      "purpose": "Advocate for hierarchy, pacing, print legibility and a finished physical object."
+    },
+    "managing-editor": {
+      "label": "Managing Editor",
+      "purpose": "Reconcile evidence and arguments, record the decision, and preserve meaningful dissent."
+    }
+  }
+}

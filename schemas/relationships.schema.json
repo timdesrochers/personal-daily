@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/personal-daily/relationships.schema.json",
+  "title": "User-confirmed relationship registry",
+  "type": "object",
+  "required": ["schema_version", "people"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "people": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "print_name", "relationship", "confirmed_by_user", "allowed_audiences"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "print_name": {"type": "string", "minLength": 1},
+          "relationship": {"type": "string", "minLength": 1},
+          "confirmed_by_user": {"const": true},
+          "allowed_audiences": {"type": "array", "items": {"enum": ["reader_only", "household", "custom"]}}
+        }
+      }
+    }
+  }
+}
