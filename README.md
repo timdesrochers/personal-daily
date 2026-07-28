@@ -1,3 +1,5 @@
+🚩 (this project sucks, btw, but the idea is worth building on) 🚩
+
 # Personal Daily
 
 Personal Daily is an offline-first newsroom for producing a compact two-page newspaper for one reader or household. It combines provider-neutral reporting roles, evidence and privacy contracts, editorial review, a reproducible HTML/PDF press pipeline, and a complete synthetic demonstration.
